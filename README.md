@@ -18,12 +18,6 @@ Exécutez le script depuis la racine du projet :
 ```bash
 uv run main.py
 ```
-Vous devez obtenir une sortie similaire à celle-ci dans la console (ainsi que la création du fichier `synthese.csv`) :
-```text
-Niveaux : 2
-     niveau  etablissements  ips_moyen  ips_min  ips_max
-0  collèges             ...        ...      ...      ...
-1    lycées             ...        ...      ...      ...
-```
+Vous devez obtenir la création du fichier `synthese.csv`
 
-## Résultats
+
