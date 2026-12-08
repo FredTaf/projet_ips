@@ -20,4 +20,10 @@ uv run main.py
 ```
 Vous devez obtenir la création du fichier `synthese.csv`
 
-
+## Résultats
+```text
+niveau,etablissements,ips_moyen,ips_min,ips_max
+collèges,173,110.8,69.1,154.1
+lycées,115,112.1,69.6,153.3
+```
+Vous devez obtenir une sortie similaire à celle-ci dans le fichier `synthese.csv`
