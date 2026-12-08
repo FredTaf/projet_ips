@@ -5,6 +5,7 @@ Le script main.py charge les données d'Indice de Position Sociale (IPS) des col
 Les données se trouvent dans le dossier `data/`, où **une ligne correspond à un établissement scolaire** :
 * `data/ips-colleges-rhone.csv` : données IPS des collèges (colonne `ips`).
 * `data/ips-lycees-rhone.csv` : données IPS des lycées (colonne `ips_etab`).
+* `data/resultats-lycees-gt-rhone-2025.csv` : données résultats des lycées géné et techno du Rhône.
 
 ## Installer
 Ouvrez un terminal dans le dossier du projet (`projet_ips`), créez l'environnement virtuel et installez `pandas` avec `uv` :
@@ -27,9 +28,12 @@ Niveaux : 2
 ```
 
 ## Résultats
-```text
-niveau,etablissements,ips_moyen,ips_median,ips_min,ips_max
-collèges,173,110.8,110.5,69.1,154.1
-lycées,115,112.1,114.7,69.6,153.3
-```
+| niveau | etablissements | ips_moyen | ips_median | ips_min | ips_max |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| collèges | 173 | 110.8 | 110.5 | 69.1 | 154.1 |
+| lycées | 115 | 112.1 | 114.7 | 69.6 | 153.3 |
+
 Vous devez obtenir une sortie similaire à celle-ci dans le fichier `synthese.csv`
+
+Taux de mentions moyen des lycées privés sous contrat :72.8%
+Taux de mentions moyen des lycées publics :54.1%

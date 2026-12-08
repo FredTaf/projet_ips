@@ -1,5 +1,7 @@
 import pandas as pd
 
+from stats import ecart, l_privees, l_publics
+
 # Chaque niveau : le fichier à lire et la colonne de l'IPS
 niveaux = {
     "collèges": {
@@ -26,7 +28,14 @@ for niveau, infos in niveaux.items():
     }
     lignes.append(ligne)
 
+
 synthese = pd.DataFrame(lignes)
 synthese.to_csv("synthese.csv", index=False)
 print("Niveaux :", len(synthese))
 print(synthese)
+# -----------------------------------------------------------------------------------------------------
+resultats = pd.read_csv("data/resultats-lycees-gt-rhone-2025.csv")
+
+l_privees(resultats)
+l_publics(resultats)
+ecart(resultats)
