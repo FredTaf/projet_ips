@@ -20,6 +20,7 @@ for niveau, infos in niveaux.items():
         "niveau": niveau,
         "etablissements": len(table),
         "ips_moyen": round(ips.mean(), 1),
+        "ips_median": round(ips.median(), 1),  # nouvelle ligne
         "ips_min": ips.min(),
         "ips_max": ips.max(),
     }
