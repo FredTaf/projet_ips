@@ -6,6 +6,10 @@ niveaux = {
         "fichier": "data/ips-colleges-rhone.csv",
         "colonne": "ips",
     },
+    "lycées": {
+        "fichier": "data/ips-lycees-rhone.csv",
+        "colonne": "ips_etab",
+    },
 }
 
 lignes = []
